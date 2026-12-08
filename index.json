@@ -280,7 +280,98 @@
         "x-com-ufo-defense-psx",
         "x-men-children-of-the-atom-psx",
         "x-men-mutant-academy-psx",
-        "x-men-vs-street-fighter-psx"
+        "x-men-vs-street-fighter-psx",
+        "alien-resurrection-psx",
+        "alone-in-the-dark-the-new-nightmare-psx",
+        "apocalypse-psx",
+        "diablo-psx",
+        "ghost-in-the-shell-psx",
+        "legacy-of-kain-soul-reaver-psx",
+        "martian-gothic-psx",
+        "mdk-psx",
+        "resident-evil-3-psx",
+        "silent-bomber-psx",
+        "spyro-the-dragon-psx",
+        "star-wars-episode-i-the-phantom-menace-psx",
+        "the-fifth-element-psx",
+        "vib-ribbon-psx",
+        "wipeout-psx",
+        "broken-sword-the-shadow-of-the-templars-psx",
+        "dreams-psx",
+        "resident-evil-directors-cut-psx",
+        "super-pang-collection-psx",
+        "toca-2-touring-cars-psx",
+        "devil-dice-psx",
+        "dragon-ball-z-ultimate-battle-22-psx",
+        "future-cop-lapd-psx",
+        "galerians-psx",
+        "mega-man-legends-2-psx",
+        "misadventures-of-tron-bonne-psx",
+        "team-buddies-psx",
+        "40-winks-psx",
+        "akuji-the-heartless-psx",
+        "alien-trilogy-psx",
+        "asterix-and-obelix-take-on-caesar-psx",
+        "asterix-mega-madness-psx",
+        "asterix-psx",
+        "batman-and-robin-psx",
+        "battle-arena-toshinden-2-psx",
+        "battle-arena-toshinden-3-psx",
+        "broken-sword-ii-the-smoking-mirror-psx",
+        "chaos-break-psx",
+        "crusader-no-remorse-psx",
+        "crusaders-of-might-and-magic-psx",
+        "cyberia-psx",
+        "darkstalkers-the-night-warriors-psx",
+        "dave-mirra-freestyle-bmx-psx",
+        "defcon-5-psx",
+        "descent-ii-psx",
+        "descent-psx",
+        "destruction-derby-psx",
+        "digimon-rumble-arena-psx",
+        "discworld-noir-psx",
+        "dynasty-warriors-psx",
+        "ehrgeiz-god-bless-the-ring-psx",
+        "evil-dead-hail-to-the-king-psx",
+        "felony-11-79-psx",
+        "forsaken-psx",
+        "front-mission-3-psx",
+        "g-darius-psx",
+        "grand-theft-auto-2-psx",
+        "grand-theft-auto-mission-pack-1-london-1969-psx",
+        "grand-theft-auto-psx",
+        "harvest-moon-back-to-nature-psx",
+        "hellnight-psx",
+        "hercs-adventures-psx",
+        "kagero-deception-ii-psx",
+        "king-of-fighters-95-the-psx",
+        "little-big-adventure-psx",
+        "lucky-luke-western-fever-psx",
+        "magic-carpet-psx",
+        "mega-man-x3-psx",
+        "overblood-psx",
+        "poy-poy-2-psx",
+        "poy-poy-psx",
+        "project-overkill-psx",
+        "rayman-2-the-great-escape-psx",
+        "rayman-psx",
+        "real-bout-fatal-fury-psx",
+        "resident-evil-survivor-psx",
+        "skullmonkeys-psx",
+        "star-ocean-the-second-story-psx",
+        "star-wars-demolition-psx",
+        "star-wars-rebel-assault-ii-the-hidden-empire-psx",
+        "the-city-of-lost-children-psx",
+        "tintin-destination-adventure-psx",
+        "tiny-tank-psx",
+        "tobal-no-1-psx",
+        "unholy-war-the-psx",
+        "vandal-hearts-ii-psx",
+        "vandal-hearts-psx",
+        "vigilante-8-2nd-offense-psx",
+        "warpath-jurassic-park-psx",
+        "x-com-terror-from-the-deep-psx",
+        "treasures-of-the-deep-psx"
       ]
     },
     "snes": {
@@ -534,6 +625,97 @@
     "x-men-children-of-the-atom-psx",
     "x-men-mutant-academy-psx",
     "x-men-vs-street-fighter-psx",
+    "alien-resurrection-psx",
+    "alone-in-the-dark-the-new-nightmare-psx",
+    "apocalypse-psx",
+    "diablo-psx",
+    "ghost-in-the-shell-psx",
+    "legacy-of-kain-soul-reaver-psx",
+    "martian-gothic-psx",
+    "mdk-psx",
+    "resident-evil-3-psx",
+    "silent-bomber-psx",
+    "spyro-the-dragon-psx",
+    "star-wars-episode-i-the-phantom-menace-psx",
+    "the-fifth-element-psx",
+    "vib-ribbon-psx",
+    "wipeout-psx",
+    "broken-sword-the-shadow-of-the-templars-psx",
+    "dreams-psx",
+    "resident-evil-directors-cut-psx",
+    "super-pang-collection-psx",
+    "toca-2-touring-cars-psx",
+    "devil-dice-psx",
+    "dragon-ball-z-ultimate-battle-22-psx",
+    "future-cop-lapd-psx",
+    "galerians-psx",
+    "mega-man-legends-2-psx",
+    "misadventures-of-tron-bonne-psx",
+    "team-buddies-psx",
+    "40-winks-psx",
+    "akuji-the-heartless-psx",
+    "alien-trilogy-psx",
+    "asterix-and-obelix-take-on-caesar-psx",
+    "asterix-mega-madness-psx",
+    "asterix-psx",
+    "batman-and-robin-psx",
+    "battle-arena-toshinden-2-psx",
+    "battle-arena-toshinden-3-psx",
+    "broken-sword-ii-the-smoking-mirror-psx",
+    "chaos-break-psx",
+    "crusader-no-remorse-psx",
+    "crusaders-of-might-and-magic-psx",
+    "cyberia-psx",
+    "darkstalkers-the-night-warriors-psx",
+    "dave-mirra-freestyle-bmx-psx",
+    "defcon-5-psx",
+    "descent-ii-psx",
+    "descent-psx",
+    "destruction-derby-psx",
+    "digimon-rumble-arena-psx",
+    "discworld-noir-psx",
+    "dynasty-warriors-psx",
+    "ehrgeiz-god-bless-the-ring-psx",
+    "evil-dead-hail-to-the-king-psx",
+    "felony-11-79-psx",
+    "forsaken-psx",
+    "front-mission-3-psx",
+    "g-darius-psx",
+    "grand-theft-auto-2-psx",
+    "grand-theft-auto-mission-pack-1-london-1969-psx",
+    "grand-theft-auto-psx",
+    "harvest-moon-back-to-nature-psx",
+    "hellnight-psx",
+    "hercs-adventures-psx",
+    "kagero-deception-ii-psx",
+    "king-of-fighters-95-the-psx",
+    "little-big-adventure-psx",
+    "lucky-luke-western-fever-psx",
+    "magic-carpet-psx",
+    "mega-man-x3-psx",
+    "overblood-psx",
+    "poy-poy-2-psx",
+    "poy-poy-psx",
+    "project-overkill-psx",
+    "rayman-2-the-great-escape-psx",
+    "rayman-psx",
+    "real-bout-fatal-fury-psx",
+    "resident-evil-survivor-psx",
+    "skullmonkeys-psx",
+    "star-ocean-the-second-story-psx",
+    "star-wars-demolition-psx",
+    "star-wars-rebel-assault-ii-the-hidden-empire-psx",
+    "the-city-of-lost-children-psx",
+    "tintin-destination-adventure-psx",
+    "tiny-tank-psx",
+    "tobal-no-1-psx",
+    "unholy-war-the-psx",
+    "vandal-hearts-ii-psx",
+    "vandal-hearts-psx",
+    "vigilante-8-2nd-offense-psx",
+    "warpath-jurassic-park-psx",
+    "x-com-terror-from-the-deep-psx",
+    "treasures-of-the-deep-psx",
     "gundam-wing-endless-duel-snes",
     "super-metroid-snes",
     "mega-man-x-snes",
@@ -542,21 +724,9 @@
     "vs-super-mario-bros-nes"
   ],
   "parked": {
-    "reason": "Unlisted, not withdrawn. Every title here pins a BIOS backend other than SCPH-1001: SCPH-5552 (PAL, sha1 f6bc2d1f5eb6593de7d089c425ac681d6fffd3f0) or SCPH-5500 (NTSC-J, sha1 b05def971d8ec59f346f2d9ac21fb742e3eb6917) and sets build.enabled, so each one takes the launcher's local generate+cmake path -- which does not support that backend yet: psx_generated_ready() / bios_generated_present() only recognise OpenBIOS_dispatch.c and SCPH1001_dispatch.c, the SDK harvest drops bios/SCPH5552.toml and recompiler/seeds/phase2_ghidra_seeds_SCPH5552.json, and psxrecomp_cli.py 'generate --bios' stages every dump as bios/SCPH1001.BIN and regenerates from bios/SCPH1001.toml. Installing any of them leaves an install folder with no launch binary; each manifest's own author_notes records the same limitation. Measured on alien-resurrection-psx and alone-in-the-dark-the-new-nightmare-psx (SCPH-5552); the rest, including every SCPH-5500 title, are parked by class (identical BIOS identity and build shape), not individually reproduced. Manifests stay on disk and ship in catalog.zip. To un-park, re-add each id to platforms.<p>.titles, rebuild titles[] as the platform lists concatenated, and drop the entry from here.",
+    "reason": "Unlisted, not withdrawn. Three groups. (1) 16 titles pin the SCPH-5500 BIOS backend (NTSC-J, sha1 b05def971d8ec59f346f2d9ac21fb742e3eb6917) and set build.enabled, so each takes the launcher's local generate+cmake path, which does not support that backend yet: psx_generated_ready() / bios_generated_present() recognise OpenBIOS_dispatch.c, SCPH1001_dispatch.c and SCPH5552_dispatch.c only, and the SDK harvest drops bios/SCPH5500.toml and recompiler/seeds/phase2_ghidra_seeds_SCPH5500.json. Installing one leaves an install folder with no launch binary. Measured on mizzurna-falls-psx on 2026-12-08 (launcher v0.8.9), the rest by class; the launcher correction is RetroPortingToolKit/Retro-Launcher pull request 67. (2) 17 titles pin SCPH-5552 (PAL, sha1 f6bc2d1f5eb6593de7d089c425ac681d6fffd3f0) in their manifest, but the game.toml of their newest kit release (v0.1.4) sets bios_config to SCPH1001.toml: generate stages the supplied dump as bios/SCPH1001.BIN and psxrecomp-bios refuses it on its sha256, so the build stops before the game is compiled. Measured on crash-bandicoot-3-warped-psx and dino-crisis-psx on 2026-12-08, the other 15 by that game.toml line. The two measured titles build and start when the manifest carries the SCPH-1001 identity instead, so this group waits on a manifest correction, not on the launcher. (3) pro-pinball-timeshock-psx pins SCPH-5552 and its kit agrees, but it is the only USA disc on that BIOS and its kit pins a psxrecomp commit (99a92c7) that no measured title uses; not measured. The other 91 titles that pin SCPH-5552 were parked here until 2026-12-08 and are listed again: the launcher recognises that backend since v0.8.4 and their kits generate from SCPH5552.toml. Manifests stay on disk and ship in catalog.zip. To un-park, re-add each id to platforms.<p>.titles, rebuild titles[] as the platform lists concatenated, and drop the entry from here.",
     "since": "2026-09-10",
     "titles": {
-      "alien-resurrection-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/alien-resurrection-psx.json"
-      },
-      "alone-in-the-dark-the-new-nightmare-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/alone-in-the-dark-the-new-nightmare-psx.json"
-      },
-      "apocalypse-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/apocalypse-psx.json"
-      },
       "colony-wars-psx": {
         "platform": "psx",
         "manifest": "titles/psx/colony-wars-psx.json"
@@ -564,10 +734,6 @@
       "crash-bandicoot-3-warped-psx": {
         "platform": "psx",
         "manifest": "titles/psx/crash-bandicoot-3-warped-psx.json"
-      },
-      "diablo-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/diablo-psx.json"
       },
       "dino-crisis-2-psx": {
         "platform": "psx",
@@ -593,22 +759,6 @@
         "platform": "psx",
         "manifest": "titles/psx/g-police-psx.json"
       },
-      "ghost-in-the-shell-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/ghost-in-the-shell-psx.json"
-      },
-      "legacy-of-kain-soul-reaver-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/legacy-of-kain-soul-reaver-psx.json"
-      },
-      "martian-gothic-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/martian-gothic-psx.json"
-      },
-      "mdk-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/mdk-psx.json"
-      },
       "metal-gear-solid-psx": {
         "platform": "psx",
         "manifest": "titles/psx/metal-gear-solid-psx.json"
@@ -629,33 +779,13 @@
         "platform": "psx",
         "manifest": "titles/psx/r-type-delta-psx.json"
       },
-      "resident-evil-3-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/resident-evil-3-psx.json"
-      },
-      "silent-bomber-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/silent-bomber-psx.json"
-      },
       "spider-man-psx": {
         "platform": "psx",
         "manifest": "titles/psx/spider-man-psx.json"
       },
-      "spyro-the-dragon-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/spyro-the-dragon-psx.json"
-      },
-      "star-wars-episode-i-the-phantom-menace-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/star-wars-episode-i-the-phantom-menace-psx.json"
-      },
       "suikoden-psx": {
         "platform": "psx",
         "manifest": "titles/psx/suikoden-psx.json"
-      },
-      "the-fifth-element-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/the-fifth-element-psx.json"
       },
       "threads-of-fate-psx": {
         "platform": "psx",
@@ -665,229 +795,25 @@
         "platform": "psx",
         "manifest": "titles/psx/tokyo-highway-battle-psx.json"
       },
-      "vib-ribbon-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/vib-ribbon-psx.json"
-      },
-      "wipeout-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/wipeout-psx.json"
-      },
       "wipeout-xl-psx": {
         "platform": "psx",
         "manifest": "titles/psx/wipeout-xl-psx.json"
-      },
-      "broken-sword-the-shadow-of-the-templars-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/broken-sword-the-shadow-of-the-templars-psx.json"
-      },
-      "dreams-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/dreams-psx.json"
-      },
-      "resident-evil-directors-cut-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/resident-evil-directors-cut-psx.json"
-      },
-      "super-pang-collection-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/super-pang-collection-psx.json"
-      },
-      "toca-2-touring-cars-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/toca-2-touring-cars-psx.json"
-      },
-      "devil-dice-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/devil-dice-psx.json"
-      },
-      "dragon-ball-z-ultimate-battle-22-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/dragon-ball-z-ultimate-battle-22-psx.json"
-      },
-      "future-cop-lapd-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/future-cop-lapd-psx.json"
-      },
-      "galerians-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/galerians-psx.json"
-      },
-      "mega-man-legends-2-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/mega-man-legends-2-psx.json"
-      },
-      "misadventures-of-tron-bonne-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/misadventures-of-tron-bonne-psx.json"
-      },
-      "team-buddies-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/team-buddies-psx.json"
-      },
-      "40-winks-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/40-winks-psx.json"
-      },
-      "akuji-the-heartless-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/akuji-the-heartless-psx.json"
-      },
-      "alien-trilogy-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/alien-trilogy-psx.json"
-      },
-      "asterix-and-obelix-take-on-caesar-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/asterix-and-obelix-take-on-caesar-psx.json"
-      },
-      "asterix-mega-madness-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/asterix-mega-madness-psx.json"
-      },
-      "asterix-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/asterix-psx.json"
-      },
-      "batman-and-robin-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/batman-and-robin-psx.json"
-      },
-      "battle-arena-toshinden-2-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/battle-arena-toshinden-2-psx.json"
-      },
-      "battle-arena-toshinden-3-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/battle-arena-toshinden-3-psx.json"
-      },
-      "broken-sword-ii-the-smoking-mirror-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/broken-sword-ii-the-smoking-mirror-psx.json"
-      },
-      "chaos-break-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/chaos-break-psx.json"
       },
       "clock-tower-the-first-fear-psx": {
         "platform": "psx",
         "manifest": "titles/psx/clock-tower-the-first-fear-psx.json"
       },
-      "crusader-no-remorse-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/crusader-no-remorse-psx.json"
-      },
-      "crusaders-of-might-and-magic-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/crusaders-of-might-and-magic-psx.json"
-      },
-      "cyberia-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/cyberia-psx.json"
-      },
-      "darkstalkers-the-night-warriors-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/darkstalkers-the-night-warriors-psx.json"
-      },
-      "dave-mirra-freestyle-bmx-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/dave-mirra-freestyle-bmx-psx.json"
-      },
       "deadheat-road-psx": {
         "platform": "psx",
         "manifest": "titles/psx/deadheat-road-psx.json"
-      },
-      "defcon-5-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/defcon-5-psx.json"
-      },
-      "descent-ii-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/descent-ii-psx.json"
-      },
-      "descent-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/descent-psx.json"
-      },
-      "destruction-derby-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/destruction-derby-psx.json"
-      },
-      "digimon-rumble-arena-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/digimon-rumble-arena-psx.json"
-      },
-      "discworld-noir-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/discworld-noir-psx.json"
-      },
-      "dynasty-warriors-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/dynasty-warriors-psx.json"
       },
       "echo-night-2-nemuri-no-shihaisha-psx": {
         "platform": "psx",
         "manifest": "titles/psx/echo-night-2-nemuri-no-shihaisha-psx.json"
       },
-      "ehrgeiz-god-bless-the-ring-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/ehrgeiz-god-bless-the-ring-psx.json"
-      },
-      "evil-dead-hail-to-the-king-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/evil-dead-hail-to-the-king-psx.json"
-      },
-      "felony-11-79-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/felony-11-79-psx.json"
-      },
-      "forsaken-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/forsaken-psx.json"
-      },
-      "front-mission-3-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/front-mission-3-psx.json"
-      },
-      "g-darius-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/g-darius-psx.json"
-      },
       "gradius-gaiden-psx": {
         "platform": "psx",
         "manifest": "titles/psx/gradius-gaiden-psx.json"
-      },
-      "grand-theft-auto-2-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/grand-theft-auto-2-psx.json"
-      },
-      "grand-theft-auto-mission-pack-1-london-1969-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/grand-theft-auto-mission-pack-1-london-1969-psx.json"
-      },
-      "grand-theft-auto-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/grand-theft-auto-psx.json"
-      },
-      "harvest-moon-back-to-nature-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/harvest-moon-back-to-nature-psx.json"
-      },
-      "hellnight-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/hellnight-psx.json"
-      },
-      "hercs-adventures-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/hercs-adventures-psx.json"
-      },
-      "kagero-deception-ii-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/kagero-deception-ii-psx.json"
-      },
-      "king-of-fighters-95-the-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/king-of-fighters-95-the-psx.json"
       },
       "king-of-fighters-96-the-psx": {
         "platform": "psx",
@@ -900,22 +826,6 @@
       "king-of-fighters-98-the-dream-match-never-ends-psx": {
         "platform": "psx",
         "manifest": "titles/psx/king-of-fighters-98-the-dream-match-never-ends-psx.json"
-      },
-      "little-big-adventure-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/little-big-adventure-psx.json"
-      },
-      "lucky-luke-western-fever-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/lucky-luke-western-fever-psx.json"
-      },
-      "magic-carpet-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/magic-carpet-psx.json"
-      },
-      "mega-man-x3-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/mega-man-x3-psx.json"
       },
       "mizzurna-falls-psx": {
         "platform": "psx",
@@ -933,93 +843,9 @@
         "platform": "psx",
         "manifest": "titles/psx/mobile-suit-z-gundam-disc-2-psx.json"
       },
-      "overblood-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/overblood-psx.json"
-      },
       "policenauts-psx": {
         "platform": "psx",
         "manifest": "titles/psx/policenauts-psx.json"
-      },
-      "poy-poy-2-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/poy-poy-2-psx.json"
-      },
-      "poy-poy-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/poy-poy-psx.json"
-      },
-      "project-overkill-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/project-overkill-psx.json"
-      },
-      "rayman-2-the-great-escape-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/rayman-2-the-great-escape-psx.json"
-      },
-      "rayman-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/rayman-psx.json"
-      },
-      "real-bout-fatal-fury-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/real-bout-fatal-fury-psx.json"
-      },
-      "resident-evil-survivor-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/resident-evil-survivor-psx.json"
-      },
-      "skullmonkeys-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/skullmonkeys-psx.json"
-      },
-      "star-ocean-the-second-story-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/star-ocean-the-second-story-psx.json"
-      },
-      "star-wars-demolition-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/star-wars-demolition-psx.json"
-      },
-      "star-wars-rebel-assault-ii-the-hidden-empire-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/star-wars-rebel-assault-ii-the-hidden-empire-psx.json"
-      },
-      "the-city-of-lost-children-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/the-city-of-lost-children-psx.json"
-      },
-      "tintin-destination-adventure-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/tintin-destination-adventure-psx.json"
-      },
-      "tiny-tank-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/tiny-tank-psx.json"
-      },
-      "tobal-no-1-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/tobal-no-1-psx.json"
-      },
-      "unholy-war-the-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/unholy-war-the-psx.json"
-      },
-      "vandal-hearts-ii-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/vandal-hearts-ii-psx.json"
-      },
-      "vandal-hearts-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/vandal-hearts-psx.json"
-      },
-      "vigilante-8-2nd-offense-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/vigilante-8-2nd-offense-psx.json"
-      },
-      "warpath-jurassic-park-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/warpath-jurassic-park-psx.json"
       },
       "wizards-harmony-2-psx": {
         "platform": "psx",
@@ -1033,17 +859,9 @@
         "platform": "psx",
         "manifest": "titles/psx/wizards-harmony-psx.json"
       },
-      "x-com-terror-from-the-deep-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/x-com-terror-from-the-deep-psx.json"
-      },
       "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-psx": {
         "platform": "psx",
         "manifest": "titles/psx/zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-psx.json"
-      },
-      "treasures-of-the-deep-psx": {
-        "platform": "psx",
-        "manifest": "titles/psx/treasures-of-the-deep-psx.json"
       }
     }
   },
