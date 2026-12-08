@@ -1,6 +1,7 @@
 {
   "id": "vs-super-mario-bros-nes",
   "name": "VS. Super Mario Bros.",
+  "boxart": "Vs. Super Mario Bros. (1986)(Nintendo)(VS UniSystem)",
   "kind": "recomp",
   "platform": "nes",
   "description": "Nintendo's arcade VS. Super Mario Bros. (Vs. System, 1986) as a native game, statically recompiled from your own dump of the board. Optional Super Mario All-Stars graphics and music from your own SNES ROM.",

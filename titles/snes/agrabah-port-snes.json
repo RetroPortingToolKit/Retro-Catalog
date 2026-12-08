@@ -1,6 +1,7 @@
 {
   "id": "agrabah-port-snes",
   "name": "AgrabahPort",
+  "boxart": "Aladdin (USA)",
   "kind": "recomp",
   "platform": "snes",
   "description": "Unofficial native PC port of the USA Super Nintendo release of Disney?s Aladdin.",

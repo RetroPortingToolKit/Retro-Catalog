@@ -1,6 +1,7 @@
 {
   "id": "bugs-bunny-lostin-time-psx",
   "name": "Bugs Bunny: Lost in Time Recomp",
+  "boxart": "Bugs Bunny - Lost in Time (USA) (En,Fr,Es)",
   "kind": "recomp",
   "platform": "psx",
   "description": "Bugs Bunny: Lost in Time (USA, SLUS-00838) statically recompiled to a native PC executable with PSXRecomp.",
