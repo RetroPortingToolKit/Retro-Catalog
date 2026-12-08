@@ -64,7 +64,7 @@
     "enabled": true,
     "source": {
       "github": "alexbeavs-ps1-ports/clock-tower-the-first-fear-recomp",
-      "ref": "v0.1.0"
+      "ref": "v0.1.1"
     },
     "toolchain": {
       "id": "cmake-clang-v1",
