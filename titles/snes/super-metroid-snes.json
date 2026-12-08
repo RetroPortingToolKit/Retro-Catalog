@@ -1,6 +1,7 @@
 {
   "id": "super-metroid-snes",
   "name": "Super Metroid",
+  "boxart": "Super Metroid (Japan, USA) (En,Ja)",
   "kind": "recomp",
   "platform": "snes",
   "description": "Super Metroid recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",

@@ -1,6 +1,7 @@
 {
   "id": "tobal2-psx",
   "name": "Tobal 2",
+  "boxart": "Tobal 2 (Japan, Asia)",
   "kind": "recomp",
   "platform": "psx",
   "description": "Tobal 2 (Japan) statically recompiled to native code with psxrecomp. English or original Japanese text.",

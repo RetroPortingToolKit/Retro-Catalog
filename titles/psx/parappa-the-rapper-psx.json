@@ -1,6 +1,7 @@
 {
   "id": "parappa-the-rapper-psx",
   "name": "PaRappa The Rapper",
+  "boxart": "PaRappa the Rapper (USA) (En,Fr,De,Es,It)",
   "kind": "recomp",
   "platform": "psx",
   "description": "a static recompilation of PaRappa the Rapper made with psxrecomp",
