@@ -280,7 +280,9 @@
         "x-com-ufo-defense-psx",
         "x-men-children-of-the-atom-psx",
         "x-men-mutant-academy-psx",
-        "x-men-vs-street-fighter-psx"
+        "x-men-vs-street-fighter-psx",
+        "colony-wars-vengeance-psx",
+        "pro-pinball-big-race-psx"
       ]
     },
     "snes": {
@@ -534,6 +536,8 @@
     "x-men-children-of-the-atom-psx",
     "x-men-mutant-academy-psx",
     "x-men-vs-street-fighter-psx",
+    "colony-wars-vengeance-psx",
+    "pro-pinball-big-race-psx",
     "gundam-wing-endless-duel-snes",
     "super-metroid-snes",
     "mega-man-x-snes",
@@ -1044,6 +1048,10 @@
       "treasures-of-the-deep-psx": {
         "platform": "psx",
         "manifest": "titles/psx/treasures-of-the-deep-psx.json"
+      },
+      "persona-2-innocent-sin-psx": {
+        "platform": "psx",
+        "manifest": "titles/psx/persona-2-innocent-sin-psx.json"
       }
     }
   },
