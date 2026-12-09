@@ -1,22 +1,22 @@
 {
-  "author_notes": "Supply the complete listed Redump CUE/BIN set and your own SCPH5552 BIOS dump. Netplay is not qualified. Native Linux and macOS owned-input setup and gameplay remain unverified. Retro v0.6.36 still has a recorded SCPH5552 generated-source detection limitation; its automatic build can stop after generation. Setup starts with Disc 1. Later discs are selected when the game requests them; direct startup of every distinct later-disc program and connected disc transitions are not qualified by this packet. The focused launcher correction is submitted at https://github.com/RetroPortingToolKit/Retro-Launcher/pull/5; submission does not mean it is merged or distributed.",
+  "author_notes": "Supply the complete listed Redump CUE/BIN set and your own SCPH1001 BIOS dump. Netplay is not qualified. Native Linux and macOS owned-input setup and gameplay remain unverified. Setup starts with Disc 1. Later discs are selected when the game requests them; direct startup of every distinct later-disc program and connected disc transitions are not qualified by this packet.",
   "bios_identity": {
     "crc32": [
-      "d786f0b9"
+      "37157331"
     ],
     "filenames": [
-      "SCPH5552.BIN",
-      "scph5552.bin"
+      "SCPH1001.BIN",
+      "scph1001.bin"
     ],
     "md5": [
-      "32736f17079d0b2b7024407c39bd3050"
+      "924e392ed05558ffdb115408c263dccf"
     ],
     "required": true,
     "sha1": [
-      "f6bc2d1f5eb6593de7d089c425ac681d6fffd3f0"
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
     ],
     "sha256": [
-      "1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09"
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
     ],
     "sizes": [
       524288
@@ -59,7 +59,7 @@
     "windows": "Final_Fantasy_VIII_Recompiled.exe"
   },
   "name": "Final Fantasy VIII",
-  "notes": "Wave 3 v0.1.0 owned-input setup release. Source fallback is pinned to the exact tested commit. Windows automated setup and isolated start/restart checks passed; GUI, audio, controls, save/load and gameplay are not qualified by those checks. Native Linux/macOS owned-input setup and gameplay remain unverified. Refreshed 2026-11-23: repository moved to alexbeavs-ps1-ports; source ref and release follow v0.1.4.",
+  "notes": "Wave 3 v0.1.0 owned-input setup release. Source fallback is pinned to the exact tested commit. Windows automated setup and isolated start/restart checks passed; GUI, audio, controls, save/load and gameplay are not qualified by those checks. Native Linux/macOS owned-input setup and gameplay remain unverified. Refreshed 2026-11-23: repository moved to alexbeavs-ps1-ports; source ref and release follow v0.1.4. Corrected 2026-12-09: bios_identity is SCPH-1001, the BIOS the kit's game.toml names (bios_config SCPH1001.toml).",
   "platform": "psx",
   "release": {
     "asset_glob": {
