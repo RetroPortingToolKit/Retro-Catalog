@@ -95,6 +95,7 @@ Title manifests may still set `bios_identity` to override the default, or
 | `platform` | string | `snes`, `psx`, `n64`, `gba`, … Must equal the folder the manifest lives in (`titles/<platform>/`) and a key of `index.json` → `platforms` |
 | `description` | string | Optional short blurb |
 | `homepage` | string | Optional URL (hub “GitHub Source”; defaults to `https://github.com/<release.github>`) |
+| `author` | string | Optional display name of the recomp/decomp author; the hub shows it as **Recomp Author** / **Decomp Author** in place of the `release.github` owner. Older launchers ignore it |
 | `author_notes` | string | Optional message from the recomp/decomp author to users; shown in the hub as **Author's Notes** (any length) |
 | `boxart` | string | Optional cover override, for titles whose name and `rom_identity.filenames` match no Libretro cover: a Libretro `Named_Boxarts` file name without `.png` (e.g. `"Tobal 2 (Japan, Asia)"`), or an `https://` URL of a PNG or JPEG. Older launchers ignore it |
 | `notes` | string | Optional catalog/maintainer footnotes (identity sources, pins); not shown in the hub |
