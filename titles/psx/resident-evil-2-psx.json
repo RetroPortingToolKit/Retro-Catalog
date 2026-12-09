@@ -1,0 +1,169 @@
+{
+  "id": "resident-evil-2-psx",
+  "name": "Resident Evil 2",
+  "kind": "recomp",
+  "platform": "psx",
+  "description": "A native recompilation setup host for Resident Evil 2 (USA Dual Shock): Leon on disc 1 and Claire on disc 2, in one install.",
+  "homepage": "https://github.com/alexbeavs-ps1-ports/resident-evil-2-recomp",
+  "rom_identity": {
+    "crc32": [
+      "6d23a781",
+      "c1f62279"
+    ],
+    "md5": [
+      "0ca749ec7bc1604136718ca16fa55319",
+      "8fdd08786af8bca1dcd33b88a432248e"
+    ],
+    "sha1": [
+      "62f53cd994d1e77dd8d7a67585623b03efb07da7",
+      "945edb866baa827d0d24ee08adbfd7bef76742a6"
+    ],
+    "sha256": [
+      "3eee42c8f920ed3d4cb5ab1a4271e3ae8c32efcbe511115bc7752eb3d00aaf87",
+      "dfbe56d03f21588d90df769aaafb88b72c58200a31ab826d99d5ecb10fc39f3c"
+    ],
+    "disc_serials": [
+      "SLUS-00748",
+      "SLUS-00756"
+    ],
+    "sizes": [
+      668960544,
+      671284320
+    ],
+    "filenames": [
+      "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 1).cue",
+      "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 1) (Track 1).bin",
+      "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 2).cue",
+      "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 2) (Track 1).bin"
+    ],
+    "track_counts": [
+      2
+    ],
+    "require_cue": true,
+    "discs": [
+      {
+        "index": 1,
+        "serial": "SLUS-00748",
+        "cue_name": "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 1).cue",
+        "bin_name": "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 1) (Track 1).bin",
+        "crc32": [
+          "6d23a781"
+        ],
+        "md5": [
+          "0ca749ec7bc1604136718ca16fa55319"
+        ],
+        "sha1": [
+          "62f53cd994d1e77dd8d7a67585623b03efb07da7"
+        ],
+        "sha256": [
+          "3eee42c8f920ed3d4cb5ab1a4271e3ae8c32efcbe511115bc7752eb3d00aaf87"
+        ],
+        "sizes": [
+          668960544
+        ],
+        "track_counts": [
+          2
+        ]
+      },
+      {
+        "index": 2,
+        "serial": "SLUS-00756",
+        "cue_name": "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 2).cue",
+        "bin_name": "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 2) (Track 1).bin",
+        "crc32": [
+          "c1f62279"
+        ],
+        "md5": [
+          "8fdd08786af8bca1dcd33b88a432248e"
+        ],
+        "sha1": [
+          "945edb866baa827d0d24ee08adbfd7bef76742a6"
+        ],
+        "sha256": [
+          "dfbe56d03f21588d90df769aaafb88b72c58200a31ab826d99d5ecb10fc39f3c"
+        ],
+        "sizes": [
+          671284320
+        ],
+        "track_counts": [
+          2
+        ]
+      }
+    ]
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin"
+  ],
+  "release": {
+    "github": "alexbeavs-ps1-ports/resident-evil-2-recomp",
+    "asset_glob": {
+      "windows": "*windows-x64.zip",
+      "linux": "*linux-x64.zip",
+      "macos": "*macos-*.zip"
+    }
+  },
+  "install_dir_name": "resident-evil-2-recomp",
+  "launch": {
+    "linux": "Resident_Evil_2_Leon",
+    "windows": "Resident_Evil_2_Leon.exe",
+    "macos": "Resident_Evil_2_Leon",
+    "programs": [
+      {
+        "id": "leon",
+        "name": "Leon",
+        "discs": [
+          1
+        ],
+        "linux": "Resident_Evil_2_Leon",
+        "windows": "Resident_Evil_2_Leon.exe",
+        "macos": "Resident_Evil_2_Leon"
+      },
+      {
+        "id": "claire",
+        "name": "Claire",
+        "discs": [
+          2
+        ],
+        "linux": "Resident_Evil_2_Claire",
+        "windows": "Resident_Evil_2_Claire.exe",
+        "macos": "Resident_Evil_2_Claire"
+      }
+    ]
+  },
+  "romm": {
+    "platforms": [
+      "ps",
+      "psx",
+      "ps1"
+    ]
+  },
+  "author_notes": "Setup kit: supply the listed CUE/BIN disc set and your own SCPH1001 BIOS dump.",
+  "notes": "One install for both scenarios: disc 1 starts Leon, disc 2 starts Claire. Choose the disc under Play. Both programs share one saves folder.",
+  "build": {
+    "enabled": true,
+    "source": {
+      "github": "alexbeavs-ps1-ports/resident-evil-2-recomp",
+      "ref": "v0.2.0"
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "github": "RetroPortingToolKit/RetroPorting-Toolchains",
+      "min_version": "1.0.3",
+      "asset_glob": {
+        "linux": "*cmake-clang-v1*linux*",
+        "windows": "*cmake-clang-v1*windows*",
+        "macos": "*cmake-clang-v1*macos*"
+      }
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "set.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
