@@ -1,0 +1,86 @@
+{
+  "id": "motor-toon-grand-prix-recomp-psx",
+  "name": "Motor Toon Grand Prix",
+  "kind": "recomp",
+  "platform": "psx",
+  "description": "A native recompilation setup host for Motor Toon Grand Prix.",
+  "homepage": "https://github.com/alexbeavs-ps1-ports/motor-toon-grand-prix-recomp",
+  "rom_identity": {
+    "crc32": [
+      "f8447d90"
+    ],
+    "md5": [
+      "82cdb35aceed9c3a7b255e8b999b1536"
+    ],
+    "sha1": [
+      "16925b62621871a66a7fd3dd858214f546d8092f"
+    ],
+    "disc_serials": [
+      "SCUS-94355"
+    ],
+    "sizes": [
+      568967616
+    ],
+    "filenames": [
+      "Motor Toon Grand Prix (USA).cue",
+      "Motor Toon Grand Prix (USA).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin"
+  ],
+  "release": {
+    "github": "alexbeavs-ps1-ports/motor-toon-grand-prix-recomp",
+    "asset_glob": {
+      "windows": "*windows-x64.zip",
+      "linux": "*linux-x64.zip",
+      "macos": "*macos-*.zip"
+    }
+  },
+  "install_dir_name": "motor-toon-grand-prix-recomp",
+  "launch": {
+    "linux": "motor_toon_grand_prix",
+    "windows": "motor_toon_grand_prix.exe",
+    "macos": "motor_toon_grand_prix"
+  },
+  "romm": {
+    "platforms": [
+      "ps",
+      "psx",
+      "ps1"
+    ]
+  },
+  "author_notes": "Setup kit: supply the listed CUE/BIN disc and your own SCPH1001 BIOS dump.",
+  "notes": "Track 01 CRC32/MD5/SHA-1 and size from the kit's catalog_identity.json; no SHA-256 because that disc was not re-measured. Launch name from the kit's EXE_NAME; release v0.1.1.",
+  "build": {
+    "enabled": true,
+    "source": {
+      "github": "alexbeavs-ps1-ports/motor-toon-grand-prix-recomp",
+      "ref": "v0.1.1"
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "github": "RetroPortingToolKit/RetroPorting-Toolchains",
+      "min_version": "1.0.3",
+      "asset_glob": {
+        "linux": "*cmake-clang-v1*linux*",
+        "windows": "*cmake-clang-v1*windows*",
+        "macos": "*cmake-clang-v1*macos*"
+      }
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
