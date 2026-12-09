@@ -1,0 +1,90 @@
+{
+  "id": "pro-pinball-big-race-psx",
+  "name": "Pro Pinball: Big Race USA",
+  "kind": "recomp",
+  "platform": "psx",
+  "description": "A native recompilation setup host for Pro Pinball: Big Race USA.",
+  "homepage": "https://github.com/alexbeavs-ps1-ports/pro-pinball-big-race-recomp",
+  "rom_identity": {
+    "crc32": [
+      "f4469fe6"
+    ],
+    "md5": [
+      "270cfffaeb3ef0ac3389937c1fa17f80"
+    ],
+    "sha1": [
+      "ea1c10b97c25666bd6b0e40d831ffe640e35478a"
+    ],
+    "sha256": [
+      "72f6ca02c777397c78874f3e92ee0bcc2693b02f8406df946789464a92f41cae"
+    ],
+    "disc_serials": [
+      "SLUS-01260"
+    ],
+    "sizes": [
+      102076800
+    ],
+    "filenames": [
+      "Pro Pinball - Big Race USA (USA).cue",
+      "Pro Pinball - Big Race USA (USA) (Track 01).bin",
+      "Pro Pinball - Big Race USA (USA) (Track 1).bin"
+    ],
+    "track_counts": [
+      40
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin"
+  ],
+  "release": {
+    "github": "alexbeavs-ps1-ports/pro-pinball-big-race-recomp",
+    "asset_glob": {
+      "windows": "*windows-x64.zip",
+      "linux": "*linux-x64.zip",
+      "macos": "*macos-*.zip"
+    }
+  },
+  "install_dir_name": "pro-pinball-big-race-recomp",
+  "launch": {
+    "linux": "pro_pinball_big_race",
+    "windows": "pro_pinball_big_race.exe",
+    "macos": "pro_pinball_big_race"
+  },
+  "romm": {
+    "platforms": [
+      "ps",
+      "psx",
+      "ps1"
+    ]
+  },
+  "author_notes": "Setup kit: supply the listed CUE/BIN disc set and your own SCPH1001 BIOS dump.",
+  "notes": "Track 01 digests measured from an owned disc (CHD, track 1 decoded) and equal to the kit's catalog_identity.json; serial and track count from the repo's disc_set.json; launch name from the kit's EXE_NAME and the release's Windows archive; release v0.1.0.",
+  "build": {
+    "enabled": true,
+    "source": {
+      "github": "alexbeavs-ps1-ports/pro-pinball-big-race-recomp",
+      "ref": "v0.1.0"
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "github": "RetroPortingToolKit/RetroPorting-Toolchains",
+      "min_version": "1.0.3",
+      "asset_glob": {
+        "linux": "*cmake-clang-v1*linux*",
+        "windows": "*cmake-clang-v1*windows*",
+        "macos": "*cmake-clang-v1*macos*"
+      }
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

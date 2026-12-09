@@ -95,6 +95,7 @@ Title manifests may still set `bios_identity` to override the default, or
 | `platform` | string | `snes`, `psx`, `n64`, `gba`, … Must equal the folder the manifest lives in (`titles/<platform>/`) and a key of `index.json` → `platforms` |
 | `description` | string | Optional short blurb |
 | `homepage` | string | Optional URL (hub “GitHub Source”; defaults to `https://github.com/<release.github>`) |
+| `author` | string | Optional display name of the recomp/decomp author; the hub shows it as **Recomp Author** / **Decomp Author** in place of the `release.github` owner. Older launchers ignore it |
 | `author_notes` | string | Optional message from the recomp/decomp author to users; shown in the hub as **Author's Notes** (any length) |
 | `boxart` | string | Optional cover override, for titles whose name and `rom_identity.filenames` match no Libretro cover: a Libretro `Named_Boxarts` file name without `.png` (e.g. `"Tobal 2 (Japan, Asia)"`), or an `https://` URL of a PNG or JPEG. Older launchers ignore it |
 | `notes` | string | Optional catalog/maintainer footnotes (identity sources, pins); not shown in the hub |
@@ -129,7 +130,7 @@ Title manifests may still set `bios_identity` to override the default, or
 | `build` | object | Optional local generate + cmake recipe. When `enabled`, Retro **Install** prefers this path; omit for third-party zip-only titles. |
 | `build.enabled` | bool | Primary install uses generate + toolchain packs |
 | `build.source.github` | string | `owner/repo` for the source zipball (default: `release.github`) |
-| `build.source.ref` | string | Tag / branch / commit pin for the source archive |
+| `build.source.ref` | string | Tag / branch / commit of the GitHub source zipball. Used only when the title has no `release.asset_glob` for the host: with one, the launcher builds from the **newest** release zip of `release.github` and ignores this field. Keep it at the tag of that newest release so the manifest says what is built |
 | `build.sdk` | object | Tools identity. Prefer harvesting emitters from the game release zip (`id` only). Optional `github` + `asset_glob.{linux,windows,macos}` remains a legacy fallback for a separate tools pack (e.g. snesrecomp). |
 | `build.toolchain` | object | Prefer downloading `cmake-clang-v1` via `github` + `asset_glob` into the shared cache (`id` required; typically `RetroPortingToolKit/RetroPorting-Toolchains`). Set `min_version` to a semver floor against `retcomm-toolchain.json` / release tag (catalog build titles currently require `1.0.3+`). Optional harvest of a legacy game-zip `toolchain/` when download is unavailable. Offline: `RETCOMM_TOOLCHAIN_DIR`. |
 | `build.generate` | object | Engine-specific generate args (see below) |
