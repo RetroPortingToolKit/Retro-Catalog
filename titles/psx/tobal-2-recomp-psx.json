@@ -1,0 +1,108 @@
+{
+  "id": "tobal-2-recomp-psx",
+  "name": "Tobal 2",
+  "kind": "recomp",
+  "platform": "psx",
+  "description": "A native recompilation setup host for Tobal 2.",
+  "homepage": "https://github.com/alexbeavs-ps1-ports/tobal-2-recomp",
+  "bios_identity": {
+    "required": true,
+    "crc32": [
+      "ff3eeb8c"
+    ],
+    "md5": [
+      "8dd7d5296a650fac7319bce665a6a53c"
+    ],
+    "sha1": [
+      "b05def971d8ec59f346f2d9ac21fb742e3eb6917"
+    ],
+    "sha256": [
+      "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH5500.BIN",
+      "scph5500.bin"
+    ]
+  },
+  "rom_identity": {
+    "crc32": [
+      "479f1388"
+    ],
+    "md5": [
+      "9d583bcc0ee949f42e07fa8613939d8d"
+    ],
+    "sha1": [
+      "50edccaaccf002673a817047905372603e63e208"
+    ],
+    "disc_serials": [
+      "SLPM-86033"
+    ],
+    "sizes": [
+      669555600
+    ],
+    "filenames": [
+      "Tobal 2 (Japan) (Rev 1).cue",
+      "Tobal 2 (Japan) (Rev 1).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin"
+  ],
+  "release": {
+    "github": "alexbeavs-ps1-ports/tobal-2-recomp",
+    "asset_glob": {
+      "windows": "*windows-x64.zip",
+      "linux": "*linux-x64.zip",
+      "macos": "*macos-*.zip"
+    }
+  },
+  "install_dir_name": "tobal-2-recomp",
+  "launch": {
+    "linux": "tobal_2",
+    "windows": "tobal_2.exe",
+    "macos": "tobal_2"
+  },
+  "romm": {
+    "platforms": [
+      "ps",
+      "psx",
+      "ps1"
+    ]
+  },
+  "author_notes": "Setup kit: supply the listed CUE/BIN disc and your own SCPH5500 BIOS dump.",
+  "notes": "Track 01 CRC32/MD5/SHA-1 and size from the kit's catalog_identity.json; no SHA-256 because that disc was not re-measured. Launch name from the kit's EXE_NAME; release v0.1.1.",
+  "build": {
+    "enabled": true,
+    "source": {
+      "github": "alexbeavs-ps1-ports/tobal-2-recomp",
+      "ref": "v0.1.1"
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "github": "RetroPortingToolKit/RetroPorting-Toolchains",
+      "min_version": "1.0.3",
+      "asset_glob": {
+        "linux": "*cmake-clang-v1*linux*",
+        "windows": "*cmake-clang-v1*windows*",
+        "macos": "*cmake-clang-v1*macos*"
+      }
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

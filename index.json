@@ -390,7 +390,10 @@
         "wipeout-xl-psx",
         "colony-wars-vengeance-psx",
         "pro-pinball-big-race-psx",
-        "metal-gear-solid-psx"
+        "metal-gear-solid-psx",
+        "bugs-bunny-lost-in-time-recomp-psx",
+        "motor-toon-grand-prix-recomp-psx",
+        "parappa-the-rapper-recomp-psx"
       ]
     },
     "snes": {
@@ -754,6 +757,9 @@
     "colony-wars-vengeance-psx",
     "pro-pinball-big-race-psx",
     "metal-gear-solid-psx",
+    "bugs-bunny-lost-in-time-recomp-psx",
+    "motor-toon-grand-prix-recomp-psx",
+    "parappa-the-rapper-recomp-psx",
     "gundam-wing-endless-duel-snes",
     "super-metroid-snes",
     "mega-man-x-snes",
@@ -762,7 +768,7 @@
     "vs-super-mario-bros-nes"
   ],
   "parked": {
-    "reason": "Unlisted, not withdrawn. Two groups. (1) 17 titles pin the SCPH-5500 BIOS backend (NTSC-J, sha1 b05def971d8ec59f346f2d9ac21fb742e3eb6917) and set build.enabled, so each takes the launcher's local generate+cmake path, which does not support that backend yet: psx_generated_ready() / bios_generated_present() recognise OpenBIOS_dispatch.c, SCPH1001_dispatch.c and SCPH5552_dispatch.c only, and the SDK harvest drops bios/SCPH5500.toml and recompiler/seeds/phase2_ghidra_seeds_SCPH5500.json. Installing one leaves an install folder with no launch binary. Measured on mizzurna-falls-psx on 2026-12-08 (launcher v0.8.9), the rest by class; the launcher correction is RetroPortingToolKit/Retro-Launcher pull request 67. (2) pro-pinball-timeshock-psx pins SCPH-5552 and its kit agrees, but it is the only USA disc on that BIOS and its kit pins a psxrecomp commit (99a92c7) that no measured title uses; not measured. The other 91 titles that pin SCPH-5552 were parked here until 2026-12-08 and are listed again: the launcher recognises that backend since v0.8.4 and their kits generate from SCPH5552.toml. 16 USA titles were in group (2) until 2026-12-09: their manifests pinned SCPH-5552 while their kits generate from SCPH1001.toml. Their manifests now carry the SCPH-1001 identity and they are listed again; crash-bandicoot-3-warped-psx and dino-crisis-psx were built and started that way with launcher v0.8.9 on 2026-12-08, the other 14 by that game.toml line. Manifests stay on disk and ship in catalog.zip. To un-park, re-add each id to platforms.<p>.titles, rebuild titles[] as the platform lists concatenated, and drop the entry from here. metal-gear-solid-psx was parked here until 2026-12-09: its manifest named the PAL discs and SCPH-5552 while kit v0.1.4 is built for the USA Rev 1 discs and SCPH-1001; it now names those and is listed again.",
+    "reason": "Unlisted, not withdrawn. Two groups. (1) 18 titles pin the SCPH-5500 BIOS backend (NTSC-J, sha1 b05def971d8ec59f346f2d9ac21fb742e3eb6917) and set build.enabled, so each takes the launcher's local generate+cmake path, which does not support that backend yet: psx_generated_ready() / bios_generated_present() recognise OpenBIOS_dispatch.c, SCPH1001_dispatch.c and SCPH5552_dispatch.c only, and the SDK harvest drops bios/SCPH5500.toml and recompiler/seeds/phase2_ghidra_seeds_SCPH5500.json. Installing one leaves an install folder with no launch binary. Measured on mizzurna-falls-psx on 2026-12-08 (launcher v0.8.9), the rest by class; the launcher correction is RetroPortingToolKit/Retro-Launcher pull request 67. (2) pro-pinball-timeshock-psx pins SCPH-5552 and its kit agrees, but it is the only USA disc on that BIOS and its kit pins a psxrecomp commit (99a92c7) that no measured title uses; not measured. The other 91 titles that pin SCPH-5552 were parked here until 2026-12-08 and are listed again: the launcher recognises that backend since v0.8.4 and their kits generate from SCPH5552.toml. 16 USA titles were in group (2) until 2026-12-09: their manifests pinned SCPH-5552 while their kits generate from SCPH1001.toml. Their manifests now carry the SCPH-1001 identity and they are listed again; crash-bandicoot-3-warped-psx and dino-crisis-psx were built and started that way with launcher v0.8.9 on 2026-12-08, the other 14 by that game.toml line. Manifests stay on disk and ship in catalog.zip. To un-park, re-add each id to platforms.<p>.titles, rebuild titles[] as the platform lists concatenated, and drop the entry from here. metal-gear-solid-psx was parked here until 2026-12-09: its manifest named the PAL discs and SCPH-5552 while kit v0.1.4 is built for the USA Rev 1 discs and SCPH-1001; it now names those and is listed again.",
     "since": "2026-09-10",
     "titles": {
       "pro-pinball-timeshock-psx": {
@@ -836,6 +842,10 @@
       "persona-2-innocent-sin-psx": {
         "platform": "psx",
         "manifest": "titles/psx/persona-2-innocent-sin-psx.json"
+      },
+      "tobal-2-recomp-psx": {
+        "platform": "psx",
+        "manifest": "titles/psx/tobal-2-recomp-psx.json"
       }
     }
   },
