@@ -137,6 +137,7 @@ Title manifests may still set `bios_identity` to override the default, or
 | `build.cmake` | object | `build_dir`, `target`, `config` (Release) |
 | `install_dir_name` | string | Folder under `apps/` |
 | `launch` | object | Relative binary names: `linux`, `windows`, `macos`. All three keys required; `""` means the title does not ship for that OS — see below |
+| `launch.programs` | object[] | Optional. A **program set**: one install whose discs boot different programs (Resident Evil 2: Leon on disc 1, Claire on disc 2). Each entry has `id`, `name`, `discs` (1-based positions it boots) and per-OS `linux` / `windows` / `macos` binary names. See below |
 | `romm` | object | Optional match hints |
 | `romm.platforms` | string[] | RomM platform slugs |
 | `romm.igdb_ids` | number[] | Optional |
@@ -155,6 +156,33 @@ A title is considered to have a ROM identity when **any** of `crc32`, `md5`,
 `sha1`, `sha256`, or `disc_serials` is non-empty. Matching succeeds if **any**
 configured digest matches the scanned file (authors may publish only the
 algorithm their gate uses).
+
+### Program sets (`launch.programs`)
+
+Some games ship a different program on each disc. A program set installs every
+program in one folder that shares one `saves/` folder. The title then needs:
+
+- `build.generate.config` naming the kit's `set.toml` (a file with a `[set]`
+  table). The launcher passes every disc of the title from the library to
+  generate, and builds with the engine's `rebuild --config set.toml`, which
+  builds each program and joins them.
+- `rom_identity.discs[]` listing every disc, so the launcher can find each one.
+- `launch.programs`, one entry per program. `launch.<os>` itself names the
+  program that disc 1 boots.
+
+At Play the launcher starts the program that owns the chosen disc. Launchers
+older than program sets build `set.toml` as a single program and stop at the
+missing second disc, so list a set only once a launcher release supports it.
+
+```json
+"launch": {
+  "windows": "Resident_Evil_2_Leon.exe", "linux": "Resident_Evil_2_Leon", "macos": "Resident_Evil_2_Leon",
+  "programs": [
+    {"id": "leon", "name": "Leon", "discs": [1], "windows": "Resident_Evil_2_Leon.exe", "linux": "Resident_Evil_2_Leon", "macos": "Resident_Evil_2_Leon"},
+    {"id": "claire", "name": "Claire", "discs": [2], "windows": "Resident_Evil_2_Claire.exe", "linux": "Resident_Evil_2_Claire", "macos": "Resident_Evil_2_Claire"}
+  ]
+}
+```
 
 ### `launch` names
 
