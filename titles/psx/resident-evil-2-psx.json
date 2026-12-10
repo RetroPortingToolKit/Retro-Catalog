@@ -139,12 +139,12 @@
     ]
   },
   "author_notes": "Setup kit: supply the listed CUE/BIN disc set and your own SCPH1001 BIOS dump.",
-  "notes": "One install for both scenarios: disc 1 starts Leon, disc 2 starts Claire. Choose the disc under Play. Both programs share one saves folder.",
+  "notes": "One install for both scenarios: the game window lists both discs; disc 1 starts Leon, disc 2 starts Claire. Both programs share one saves folder.",
   "build": {
     "enabled": true,
     "source": {
       "github": "alexbeavs-ps1-ports/resident-evil-2-recomp",
-      "ref": "v0.2.0"
+      "ref": "v0.3.0"
     },
     "toolchain": {
       "id": "cmake-clang-v1",
