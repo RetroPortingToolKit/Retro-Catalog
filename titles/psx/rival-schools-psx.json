@@ -3,35 +3,93 @@
   "name": "Rival Schools: United by Fate",
   "kind": "recomp",
   "platform": "psx",
-  "description": "A native recompilation setup host for Rival Schools: United by Fate.",
+  "description": "A native recompilation setup host for Rival Schools: United by Fate (USA): the Arcade Disc on disc 1 and the Evolution Disc on disc 2, in one install.",
   "homepage": "https://github.com/alexbeavs-ps1-ports/rival-schools-recomp",
   "rom_identity": {
     "crc32": [
-      "be1ce7d9"
+      "be1ce7d9",
+      "a1134215"
     ],
     "md5": [
-      "742089ecce542ff076d862694e150370"
+      "742089ecce542ff076d862694e150370",
+      "a7af7e5b80c23fdd08db6b629399dfd7"
     ],
     "sha1": [
-      "4bc0b5d38806d7836850d869654bf662b00490d9"
+      "4bc0b5d38806d7836850d869654bf662b00490d9",
+      "2bf1af92ed996ebd4d624046496d21567aac39f0"
     ],
     "sha256": [
-      "bbf78ce4149be0538b83fcc00843473957c459b25f0a2da43fb0c253204e4f23"
+      "bbf78ce4149be0538b83fcc00843473957c459b25f0a2da43fb0c253204e4f23",
+      "7e9265de0072e66085528d80bcc4dea71423d6e8efd47b2ebd135e25b14a05a3"
     ],
     "disc_serials": [
-      "SLUS-00681"
+      "SLUS-00681",
+      "SLUS-00771"
     ],
     "sizes": [
-      725629632
+      725629632,
+      385655088
     ],
     "filenames": [
       "Rival Schools - United by Fate (USA) (Disc 1) (Arcade Disc).cue",
-      "Rival Schools - United by Fate (USA) (Disc 1) (Arcade Disc).bin"
+      "Rival Schools - United by Fate (USA) (Disc 1) (Arcade Disc).bin",
+      "Rival Schools - United by Fate (USA) (Disc 2) (Evolution Disc).cue",
+      "Rival Schools - United by Fate (USA) (Disc 2) (Evolution Disc).bin"
     ],
     "track_counts": [
       1
     ],
-    "require_cue": true
+    "require_cue": true,
+    "discs": [
+      {
+        "index": 1,
+        "serial": "SLUS-00681",
+        "cue_name": "Rival Schools - United by Fate (USA) (Disc 1) (Arcade Disc).cue",
+        "bin_name": "Rival Schools - United by Fate (USA) (Disc 1) (Arcade Disc).bin",
+        "crc32": [
+          "be1ce7d9"
+        ],
+        "md5": [
+          "742089ecce542ff076d862694e150370"
+        ],
+        "sha1": [
+          "4bc0b5d38806d7836850d869654bf662b00490d9"
+        ],
+        "sha256": [
+          "bbf78ce4149be0538b83fcc00843473957c459b25f0a2da43fb0c253204e4f23"
+        ],
+        "sizes": [
+          725629632
+        ],
+        "track_counts": [
+          1
+        ]
+      },
+      {
+        "index": 2,
+        "serial": "SLUS-00771",
+        "cue_name": "Rival Schools - United by Fate (USA) (Disc 2) (Evolution Disc).cue",
+        "bin_name": "Rival Schools - United by Fate (USA) (Disc 2) (Evolution Disc).bin",
+        "crc32": [
+          "a1134215"
+        ],
+        "md5": [
+          "a7af7e5b80c23fdd08db6b629399dfd7"
+        ],
+        "sha1": [
+          "2bf1af92ed996ebd4d624046496d21567aac39f0"
+        ],
+        "sha256": [
+          "7e9265de0072e66085528d80bcc4dea71423d6e8efd47b2ebd135e25b14a05a3"
+        ],
+        "sizes": [
+          385655088
+        ],
+        "track_counts": [
+          1
+        ]
+      }
+    ]
   },
   "rom_extensions": [
     ".cue",
@@ -49,7 +107,29 @@
   "launch": {
     "linux": "Rival_Schools_Arcade",
     "windows": "Rival_Schools_Arcade.exe",
-    "macos": "Rival_Schools_Arcade"
+    "macos": "Rival_Schools_Arcade",
+    "programs": [
+      {
+        "id": "arcade",
+        "name": "Arcade Disc",
+        "discs": [
+          1
+        ],
+        "linux": "Rival_Schools_Arcade",
+        "windows": "Rival_Schools_Arcade.exe",
+        "macos": "Rival_Schools_Arcade"
+      },
+      {
+        "id": "evolution",
+        "name": "Evolution Disc",
+        "discs": [
+          2
+        ],
+        "linux": "Rival_Schools_Evolution_Disc",
+        "windows": "Rival_Schools_Evolution_Disc.exe",
+        "macos": "Rival_Schools_Evolution_Disc"
+      }
+    ]
   },
   "romm": {
     "platforms": [
@@ -59,12 +139,12 @@
     ]
   },
   "author_notes": "Setup kit: supply the listed CUE/BIN disc set and your own SCPH1001 BIOS dump.",
-  "notes": "Track 01 digests measured from an owned disc set; serials and track counts from the repo's disc_set.json; launch name from the kit's EXE_NAME; release v0.1.3.",
+  "notes": "One install for both discs: the game window lists both; disc 1 starts the Arcade Disc, disc 2 the Evolution Disc. Both programs share one saves folder.",
   "build": {
     "enabled": true,
     "source": {
       "github": "alexbeavs-ps1-ports/rival-schools-recomp",
-      "ref": "v0.1.3"
+      "ref": "v0.2.0"
     },
     "toolchain": {
       "id": "cmake-clang-v1",
@@ -78,7 +158,7 @@
     },
     "generate": {
       "engine": "psxrecomp",
-      "config": "game.toml"
+      "config": "set.toml"
     },
     "cmake": {
       "build_dir": "build",
